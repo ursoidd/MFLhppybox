@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+}
+
+body {
+    display: grid;
+    grid-template: 80px 1640px 300px / 1fr;
+}
+
+#products {
+    display: grid;
+    grid-template-columns: 10% 80% 10%;
+    background-color: rgb(212, 212, 212);
+}
+
+.product-list {
+    background-color: whitesmoke;
+    display: grid;
+    grid-template:  1fr 1fr 1fr 1fr/ 20% 20% 20% 20% 20%;
+}
+
+.product img {
+    width: 92.7%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+.product {
+    border: solid gray 1px;
+    border-radius: 10px;
+    margin: 5px;
+    display: grid;
+    font-family: "Open Sans";
+}
+
+.product div {
+    background-color: orange;
+    height: 4vh;
+    border-radius: 10px;
+    margin: 2.5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product a {
+    text-decoration: none;
+    font-family: "Merriweather Sans";
+    color: rgb(53, 53, 53);
+}

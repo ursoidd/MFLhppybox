@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+}
+
+body {
+    display: grid;
+    grid-template: 80px 884px 800px 300px / 1fr;
+}
+
+#main-bg {
+    text-align: center;
+    background-color: aqua;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#main-bg div {
+    width: 65%;
+}
+
+#main-bg h1 {
+    font-family: "Merriweather Sans";
+    color: rgb(255, 255, 255);
+    font-weight: 350;
+    font-size: 65px;
+}
+
+#showcase {
+    display: grid;
+    grid-template: 1fr 1fr / 10% 20% 20% 20% 20% 10%;
+}
+
+.bundle {
+    background-color: transparent;
+    height: 40vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.promo {
+    width: 90%;
+    background-color: transparent;
+    height: 80%;
+    display: grid;
+    grid-template: 1fr 1fr / 1fr 1fr;
+}
+
+.lone {
+    width: 90%;
+    height: 78%;
+    border: solid 2px;
+    border-color: rgb(172, 172, 172);
+    border-radius: 10px;
+    margin: 3px;
+}
+
+.promo div {
+    border: solid 2px;
+    border-color: rgb(172, 172, 172);
+    border-radius: 10px;
+    margin: 3px;
+}
+
+.bundle a {
+    width: 90%;
+    height: 17%;
+}
+
+.check_offer {
+    width: 100%;
+    height: 100%;
+    background-color: orange;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+}
+
+.bundle a {
+    font-family: "Merriweather Sans";
+    color: rgb(53, 53, 53);
+    text-decoration: none;
+}

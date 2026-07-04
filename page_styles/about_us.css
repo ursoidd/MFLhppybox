@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+}
+
+body {
+    display: grid;
+    grid-template-rows: 80px 900px 300px;
+}
+
+#about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.info-box {
+    background-color: rgb(238, 238, 238);
+    width: 80%;
+    height: 80%;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.info-mage {
+    background-image: url(https://cdn.freepixel.com/thumb/free-photos-shopping-and-home-delivery-service-photo---a-man-is-walking-down-the-street-carrying-a-cardboard-box-th-1004307188.jpg);
+    width: 30%;
+    height: 80%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.info-text {
+    margin-left: 1%;
+    font-family: "Merriweather Sans";
+    font-size: 24px;
+    width: 60%;
+    height: 80%;
+}

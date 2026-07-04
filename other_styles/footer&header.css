@@ -1,0 +1,79 @@
+header {
+    background-color: #206320;
+    position: sticky;
+    top: 0;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+header input {
+    height: 3vh;
+    border: solid rgb(184, 184, 184);
+    background-color: rgb(223, 223, 223);
+    border-radius: 20px;
+    width: 35%;
+    font-size: 16px;
+    margin-left: 7.5%;
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+button:focus {
+    outline: none;
+}
+
+header a {
+    color: rgb(255, 220, 220);
+    text-decoration: none;
+    font-size: 24px;
+    font-family: "Merriweather Sans";
+}
+
+.logo {
+    padding-top: 5px;
+    height: 60px;
+    margin-left: 25px;
+}
+
+header img {
+    height: 60px;
+    padding-top: 5px;
+}
+
+footer {
+    background-color: rgb(1, 63, 12);
+    display: grid;
+    grid-template: 1fr / 15% 23.33% 23.33% 23.33% 15%;
+}
+
+#footer-content {
+    height: 29vh;
+    background-color: transparent;
+    margin: 2%;
+    text-align: center;
+}
+
+#footer-content h2 {
+    color: whitesmoke;
+    font-family: "Nunito Sans";
+    font-weight: 400;
+}
+
+#footer-content p {
+    font-size: 18px;
+    color: whitesmoke;
+    font-family: "Nunito Sans";
+    font-weight: 300;
+}
+
+#footer-content hr {
+    width: 50%;
+    justify-self: center;
+    height: 0.1px;
+}
+
+#footer-content img {
+    height: 40px;
+}

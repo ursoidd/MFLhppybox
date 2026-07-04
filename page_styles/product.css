@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+}
+
+body {
+    display: grid;
+    grid-template-rows: 80px 800px 410px 300px;
+}
+
+.main-product {
+    background-color: whitesmoke;
+    display: grid;
+    grid-template: 12.5% 75% 12.5% / 10% 40% 40% 10% ;
+}
+
+.main-image img {
+    width: 100%;
+}
+
+.main-product h2 {
+    font-family: "Open Sans";
+    font-size: 28px;
+    font-weight: 100px;
+}
+
+.main-product h1 {
+    font-family: "Open Sans";
+    font-size: 48px;
+}
+
+.add-button {
+    margin-left: 10px;
+    background-color: orange;
+    width: 65%;
+    height: 8vh;
+    border-radius: 10px;
+    font-family: "Merriweather Sans";
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+}
+
+.main-product a {
+    text-decoration: none;
+    color: rgb(53, 53, 53);
+}
+
+.infobuy {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+#other-products {
+    display: grid;
+    grid-template-columns: 10% 80% 10%;
+    background-color: rgb(212, 212, 212);
+}
+
+.product-list {
+    background-color: whitesmoke;
+    display: grid;
+    grid-template:  1fr / 20% 20% 20% 20% 20%;
+}
+
+.product img {
+    width: 92.7%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+.product {
+    border: solid gray 1px;
+    border-radius: 10px;
+    margin: 5px;
+    display: grid;
+    font-family: "Open Sans";
+}
+
+.product div {
+    background-color: orange;
+    height: 4vh;
+    border-radius: 10px;
+    margin: 2.5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product a {
+    text-decoration: none;
+    font-family: "Merriweather Sans";
+    color: rgb(53, 53, 53);
+}
